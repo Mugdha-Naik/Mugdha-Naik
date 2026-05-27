@@ -3,12 +3,9 @@
 
 - 🔭 I’m currently working on **AI-powered interview preparation platform**
 
-- 🌱 I’m currently learning **React, UI/UX, Full stack projects, hackathons, and frontend development**
-
 - 📫 How to reach me **mugdhanaik63@gmail.com**
 
-- 📄 Know about my experiences  
-  https://www.overleaf.com/read/xryzsqkyyxzx#709aa0
+- 📄 [View My Resume](https://www.overleaf.com/read/xryzsqkyyxzx#709aa0)
 
 <h3 align="left">Connect with me:</h3>
 
